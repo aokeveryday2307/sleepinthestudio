@@ -24,13 +24,14 @@ class SleepAudioEngine {
     this.timerID = null;
 
     // 16-step pattern matrix: [kick, snare, hat, 808, synth]
-    this.pattern = {
-      kick:,
-      snare:,
-      hat:,
-      sub808:[1,0,0,0, 0,0,1,0, 0,0,1,0, 0,0,0,0],
-      synth: [1,0,0,1, 0,0,1,0, 0,0,0,0, 1,0,0,0]
+        this.pattern = {
+      kick: new Array(1,0,0,0, 0,0,1,0, 0,0,1,0, 0,0,0,0),
+      snare: new Array(0,0,0,0, 1,0,0,0, 0,0,0,0, 1,0,0,0),
+      hat: new Array(1,0,1,0, 1,0,1,0, 1,0,1,0, 1,1,1,1),
+      sub808: new Array(1,0,0,0, 0,0,1,0, 0,0,1,0, 0,0,0,0),
+      synth: new Array(1,0,0,1, 0,0,1,0, 0,0,0,0, 1,0,0,0)
     };
+
 
     this.synthSettings = {
       waveform: 'triangle',
