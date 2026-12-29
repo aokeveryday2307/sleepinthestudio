@@ -100,7 +100,7 @@ function mountStudioUI() {
     '      <input type="range" id="master-vol" min="0" max="1.2" step="0.01" value="0.9" />',
     '      <label><input type="checkbox" id="chk-limiter" checked /> LIMITER</label>',
     '    </div>',
-    '  </section>'
+    '  </section>',
     '  <main class="studio-workspace">',
     '    <aside class="left-rack">',
     '      <div class="win-subwindow">',
