@@ -502,3 +502,4 @@ class SleepAudioEngine {
       setTimeout(() => this.onStepCallback(step), delayMs);
     }
   }
+}
