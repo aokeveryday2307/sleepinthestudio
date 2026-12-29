@@ -101,7 +101,6 @@ function mountStudioUI() {
     '      <label><input type="checkbox" id="chk-limiter" checked /> LIMITER</label>',
     '    </div>',
     '  </section>'
-  ].join('\n');
     '  <main class="studio-workspace">',
     '    <aside class="left-rack">',
     '      <div class="win-subwindow">',
