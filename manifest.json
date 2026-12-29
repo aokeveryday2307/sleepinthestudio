@@ -1,0 +1,16 @@
+{
+  "name": "sleepinthestudio",
+  "short_name": "sleepinthestudio",
+  "description": "Zero-lag Y2K / FL-inspired Web DAW, Vocal Studio & Snippet Maker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#181b20",
+  "theme_color": "#0054E3",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230054E3'/%3E%3Crect x='6' y='6' width='52' height='52' fill='%23C0C0C0' stroke='%23FFFFFF' stroke-width='2'/%3E%3Crect x='12' y='14' width='40' height='10' fill='%23000080'/%3E%3Ctext x='32' y='46' font-family='monospace' font-size='20' font-weight='bold' fill='%23111' text-anchor='middle'%3ESITS%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
